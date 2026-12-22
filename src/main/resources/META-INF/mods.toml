@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="first_person_particle_culling"
+version="1.0.0"
+displayName="First-Person Particle Culling"
+displayTest="IGNORE_ALL_VERSION"
+description='''Hide particles at the camera and fade nearby particles in without reducing distant effects.'''
+[[dependencies.first_person_particle_culling]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="CLIENT"

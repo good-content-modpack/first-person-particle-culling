@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "dev.goodcontent.clearance.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "clearance.refmap.json",
+  "client": ["ParticleMixin", "ParticleEngineMixin"],
+  "injectors": {"defaultRequire": 1}
+}

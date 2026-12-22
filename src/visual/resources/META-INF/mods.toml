@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="clearance_test_driver"
+version="1.0.0"
+displayName="Disposable Clearance Test Driver"
+description='''Creates a flat world, captures frames and exits. Never install in a real profile.'''
